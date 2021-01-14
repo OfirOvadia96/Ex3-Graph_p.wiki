@@ -11,7 +11,7 @@
 * edges_in : a dictionary that holds the incoming edges
 * edges_out: a dictionary that holds the sent edges
 
-<h2> DiGraph </h2>
+<h2> DiGraph: </h2>
 
 * v_size: Returns the number of vertices in this graph.
 * e_size: Returns the number of edges in this graph.
