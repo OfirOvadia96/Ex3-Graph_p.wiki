@@ -37,6 +37,9 @@
 * dfs: The algorithm starts the search from a node in the graph and advances along the graph until it gets stuck, then it repeats its traces until it can choose to advance to the node it has not yet reached.
 * Reboot: Initializes the graph nodes for the work of the various algorithms and functions
 
+
+![גרף](https://user-images.githubusercontent.com/73709686/104656658-54bc3300-56c8-11eb-88a0-db2dbf87fac6.PNG)
+
 <h2> Run_Times: </h2>
 
 
@@ -71,7 +74,5 @@ G_1000_8000_1|                0.0145179|                     0.8839075|         
 G_10000_80000-1     |           0.1932926|                      621.5119662|                 101.442834599999|  |
 G_20000_160000_1    |           0.413456399999945|                    927.4754|                 324.99722| |
 G_30000_240000_1|               0.5178345|                           1132.47812003|               446.854402| | 
-
-
 
                    
